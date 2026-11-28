@@ -28,14 +28,31 @@ export const shows = [
   { date: '[дд.мм.гггг]', title: '[Название]', place: '[Место / результат]' },
 ];
 
-// size: 'wide' — на две колонки, 'tall' — на две строки
+// size: 'wide' — на две колонки, 'tall' — на две строки, 'full' — на всю ширину
 export const photos = [
-  { src: `${base}photos/6.jpg`, alt: 'WIAR танцуют в поле', size: 'wide' },
+  { src: `${base}photos/7.jpg`, alt: 'WIAR в поле, руки подняты вверх', size: 'wide' },
   { src: `${base}photos/5.jpg`, alt: 'Участницы коллектива', size: 'tall' },
   { src: `${base}photos/1.jpg`, alt: 'Круг из танцовщиц, вид сверху' },
   { src: `${base}photos/2.jpg`, alt: 'Участницы на траве' },
   { src: `${base}photos/4.jpg`, alt: 'Съёмка под водой' },
-  { src: `${base}photos/3.jpg`, alt: 'Танец в движении', size: 'wide' },
+  { src: `${base}photos/6.jpg`, alt: 'WIAR танцуют в поле', size: 'wide' },
+  { src: `${base}photos/3.jpg`, alt: 'Танец в движении', size: 'full' },
+];
+
+// Видео: фильм целиком и короткие ролики с репетиций/съёмок
+export const film = {
+  src: `${base}video/film.mp4`,
+  poster: `${base}video/film.jpg`,
+  title: '[Название фильма]',
+  duration: '1:46',
+};
+
+export const clips = [
+  { src: `${base}video/clip1.mp4`, poster: `${base}video/clip1.jpg`, title: '[Подпись к видео]' },
+  { src: `${base}video/clip2.mp4`, poster: `${base}video/clip2.jpg`, title: '[Подпись к видео]' },
+  { src: `${base}video/clip3.mp4`, poster: `${base}video/clip3.jpg`, title: '[Подпись к видео]' },
+  { src: `${base}video/clip4.mp4`, poster: `${base}video/clip4.jpg`, title: '[Подпись к видео]' },
+  { src: `${base}video/clip5.mp4`, poster: `${base}video/clip5.jpg`, title: '[Подпись к видео]' },
 ];
 
 export const join = {

@@ -5,6 +5,7 @@ import About from './components/About.jsx';
 import Styles from './components/Styles.jsx';
 import Shows from './components/Shows.jsx';
 import Gallery from './components/Gallery.jsx';
+import Videos from './components/Videos.jsx';
 import Join from './components/Join.jsx';
 import Footer from './components/Footer.jsx';
 
@@ -30,6 +31,7 @@ export default function App() {
         <About />
         <Styles />
         <Shows />
+        <Videos />
         <Gallery />
         <Join />
       </main>
