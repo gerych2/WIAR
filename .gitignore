@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.idea/
+*.MOV
+*.mov
+static-version/
+# копии из старой версии — рабочие файлы лежат в public/
+/hero.mp4
+/hero-poster.jpg
+/photos/
+/index.js
